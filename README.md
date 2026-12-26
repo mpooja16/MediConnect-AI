@@ -1,340 +1,313 @@
 # 🏥 MediConnect AI
-AI-powered Smart Healthcare Management Platform connecting patients, doctors, and hospitals through intelligent, secure, and scalable digital healthcare solutions.
+### AI-Powered Smart Healthcare Management Platform
 
-![Status](https://img.shields.io/badge/Status-Under%20Development-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Project](https://img.shields.io/badge/Project-Final%20Year%20AI%20%26%20DS-orange)
-![Domain](https://img.shields.io/badge/Domain-HealthTech-red)
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-HealthTech-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Integrated-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Active%20Development-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
 
----
-
-# 📖 Overview
-
-**MediConnect AI** is a next-generation, AI-powered Smart Healthcare Management Platform designed to simplify and modernize hospital operations. The platform securely connects **patients, doctors, and administrators** through a centralized digital ecosystem that streamlines appointments, electronic medical records, communication, and healthcare management.
-
-By combining modern web technologies with Artificial Intelligence, **MediConnect AI** aims to:
-
-* 📉 **Reduce paperwork** and manual administrative overhead.
-* ⚙️ **Improve operational efficiency** across hospital departments.
-* ❤️ **Enhance patient care** through intelligent, data-driven insights.
-* 💻 **Deliver a secure, seamless, and modern digital healthcare experience.**
+**MediConnect AI** is an AI-powered healthcare management platform designed to connect patients, doctors, and healthcare administrators through a unified digital ecosystem. It aims to simplify healthcare workflows with appointment management, electronic medical records, intelligent assistance, and secure communication.
 
 ---
 
-# 🎯 Vision
+## 📌 Overview
 
-To build a scalable and intelligent healthcare ecosystem that empowers hospitals and clinics with secure digital infrastructure while improving the overall healthcare experience for both patients and medical professionals.
+Traditional healthcare environments often depend on disconnected systems and manual processes to manage appointments, patient records, prescriptions, and communication.
 
----
+MediConnect AI aims to address these challenges through a centralized platform that combines full-stack web development, artificial intelligence, and modern software architecture.
 
-# ❗ Problem Statement
+The platform is designed around three primary user roles:
 
-Many hospitals and clinics continue to rely on manual paperwork or disconnected software systems for managing appointments, patient records, doctor schedules, and communication.
+- **Patients:** Access healthcare services and manage appointments and medical information.
+- **Doctors:** Manage schedules, patient information, and clinical workflows.
+- **Administrators:** Oversee users, departments, and healthcare operations.
 
-These challenges often result in:
+## ❗ Problem Statement
 
-* Long patient waiting times
-* Fragmented medical records
-* Administrative inefficiencies
-* Scheduling conflicts
-* Limited doctor–patient communication
-* Increased paperwork
-* Reduced operational productivity
+Healthcare organizations face several operational challenges:
 
----
+- Manual and time-consuming administrative processes.
+- Fragmented patient medical records.
+- Appointment scheduling conflicts.
+- Limited communication between patients and doctors.
+- Difficulty accessing and managing healthcare information.
+- Lack of integrated intelligent assistance.
 
-# 💡 Proposed Solution
+## 💡 Proposed Solution
 
-MediConnect AI introduces a centralized cloud-based healthcare platform that streamlines hospital operations through secure authentication, digital patient records, intelligent appointment management, AI-powered healthcare assistance, and real-time communication.
+MediConnect AI proposes a centralized healthcare management system with role-based access, digital medical records, appointment workflows, and AI-assisted healthcare features.
 
-The platform is designed to support both small clinics and large healthcare institutions while remaining scalable for future expansion.
+Its objective is to improve operational efficiency, simplify healthcare interactions, and provide a foundation for scalable digital healthcare services.
 
----
+## ✨ Key Features
 
-# ✨ Core Features
+### 👤 Patient Portal
+- User registration and authentication.
+- Appointment booking and management.
+- Electronic medical record access.
+- Medical history management.
+- Digital prescription workflows.
+- Patient dashboard.
 
-## 👤 Patient Portal
+### 👨‍⚕️ Doctor Portal
+- Doctor authentication.
+- Appointment management.
+- Patient information access.
+- Clinical notes management.
+- Schedule management.
+- Doctor dashboard.
 
-* Secure Registration & Authentication
-* Online Appointment Booking
-* Electronic Medical Records (EMR)
-* Digital Prescriptions
-* Laboratory Report Access
-* Appointment History
-* Medicine Reminder
-* Doctor Communication
-* Feedback & Rating System
+### 🏥 Administrator Portal
+- User management.
+- Doctor management and verification.
+- Department management.
+- Role-based access control.
+- Administrative dashboard.
+- Analytics and system management.
 
----
+### 🤖 AI-Powered Capabilities
 
-## 👨‍⚕️ Doctor Portal
+The project includes an AI integration layer designed to support:
 
-* Secure Login
-* Appointment Management
-* Patient Medical History
-* Digital Prescription Management
-* Clinical Notes
-* Schedule Management
-* Patient Communication
-* Dashboard & Analytics
+- AI healthcare assistance.
+- Healthcare FAQ responses.
+- Appointment recommendations.
+- Medical report summarization.
+- Clinical risk assessment support.
+- Healthcare-related intelligent interactions.
 
----
+**Important:** AI-generated information is intended as decision-support assistance and must not replace professional medical diagnosis or treatment.
 
-## 🏥 Admin Portal
-
-* User Management
-* Doctor Management
-* Department Management
-* Appointment Monitoring
-* Hospital Dashboard
-* Reports & Analytics
-* Role-Based Access Control (RBAC)
-* System Configuration
-
----
-
-# 🤖 Artificial Intelligence Features
-
-* AI Healthcare Assistant
-* AI Appointment Recommendations
-* AI Medicine Reminder
-* AI Medical Report Summarization
-* AI Healthcare FAQ Assistant
-
-### Future AI Enhancements
-
-* AI Health Risk Prediction
-* Clinical Decision Support
-* Predictive Hospital Analytics
+### 🔔 Additional Capabilities
+- Real-time communication architecture.
+- Notification management.
+- Medicine reminder functionality.
+- Feedback management.
+- Analytics and reporting.
+- Digital healthcare workflows.
 
 ---
 
-# 🛠 Technology Stack
+## 🛠 Technology Stack
 
-## Frontend
-
-* React.js
-* Tailwind CSS
-* HTML5
-* JavaScript
-
-## Backend
-
-* Node.js
-* Express.js
-
-## Database
-
-* MongoDB Atlas
-
-## Authentication
-
-* JWT Authentication
-* Firebase Authentication (Optional)
-
-## Cloud Services
-
-* Cloudinary
-* MongoDB Atlas
-
-## Real-Time Communication
-
-* Socket.IO
-
-## Deployment
-
-* Vercel
-* Render
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| Authentication | JWT, bcrypt |
+| AI Integration | OpenAI API, Anthropic Claude API |
+| Real-Time Communication | Socket.IO |
+| Cloud Services | Cloudinary |
+| API Testing | Postman |
+| Testing | Jest |
+| DevOps | Docker, Docker Compose |
+| Version Control | Git, GitHub |
 
 ---
 
-# 🏗 System Modules
+## 🏗 System Architecture
 
-* Landing Page
-* Authentication
-* Patient Dashboard
-* Doctor Dashboard
-* Admin Dashboard
-* Appointment Management
-* Electronic Medical Records
-* Prescription Management
-* Notification System
-* Feedback & Rating
-* Reports & Analytics
-* AI Assistant
+MediConnect AI follows a modular full-stack architecture.
 
----
+```text
+              USERS
+                |
+       React Frontend
+                |
+         REST API Layer
+                |
+       Node.js / Express
+                |
+     -----------------------
+     |          |          |
+ Authentication AI Layer  Modules
+     |          |          |
+     |       AI APIs       |
+     |                     |
+     -----------------------
+                |
+          MongoDB Database
+                |
+       Cloud / File Storage
+```
 
-# 📂 Project Structure
+The architecture separates frontend presentation, backend business logic, authentication, AI services, and data persistence to support maintainability and future scalability.
+
+## 📂 Project Structure
 
 ```text
 MediConnect-AI/
 │
-├── frontend/
+├── .github/
+│   └── workflows/
+│
 ├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── middlewares/
+│   │   ├── modules/
+│   │   ├── routes/
+│   │   ├── sockets/
+│   │   └── utils/
+│   ├── tests/
+│   └── Dockerfile
+│
+├── frontend/
+│   └── src/
+│       ├── api/
+│       ├── components/
+│       ├── features/
+│       ├── hooks/
+│       ├── routes/
+│       └── store/
+│
 ├── docs/
-├── database/
-├── assets/
-├── README.md
-└── .gitignore
+│   ├── AI_CLINICAL_GOVERNANCE.md
+│   ├── API_DOCUMENTATION.md
+│   ├── INSTALLATION_GUIDE.md
+│   ├── INTERVIEW_QA.md
+│   └── README.md
+│
+├── postman/
+├── test-app/
+├── docker-compose.yml
+├── .gitignore
+└── README.md
 ```
 
----
+## 🚀 Getting Started
 
-# 🚀 Roadmap
+### Prerequisites
 
-### Phase 1
+Install the following before running the application:
 
-* Project Planning
-* Research
-* Documentation
+- Node.js
+- npm
+- MongoDB or MongoDB Atlas
+- Git
+- Visual Studio Code (recommended)
 
-### Phase 2
+### 1. Clone the repository
 
-* System Architecture
-* Database Design
-* UI/UX Design
+```bash
+git clone https://github.com/mpooja16/MediConnect-AI.git
+cd MediConnect-AI
+```
 
-### Phase 3
+### 2. Configure the backend
 
-* Authentication
-* Patient Module
-* Doctor Module
-* Admin Module
+```bash
+cd backend
+npm install
+```
 
-### Phase 4
+Create a `.env` file using the configuration guide in `docs/INSTALLATION_GUIDE.md`.
 
-* AI Integration
-* Notifications
-* Analytics
-* Security Enhancements
+Add the required database connection, authentication, cloud storage, and AI provider credentials.
 
-### Phase 5
+### 3. Start the backend
 
-* Testing
-* Deployment
-* Documentation
-* Portfolio Showcase
+Follow the backend start script and environment configuration documented in the installation guide.
 
----
+### 4. Configure the frontend
 
-# 🎯 Project Objectives
+```bash
+cd frontend
+npm install
+```
 
-* Digitize hospital operations
-* Improve patient experience
-* Reduce administrative workload
-* Secure healthcare records
-* Enhance doctor–patient communication
-* Integrate Artificial Intelligence into healthcare workflows
-* Build a scalable and maintainable HealthTech platform
+Start the frontend using its configured development script once the frontend entry point and Vite configuration are available.
+
+### 5. Docker
+
+Docker configuration is provided through the project's Dockerfiles and `docker-compose.yml`. Refer to the installation guide for the required environment variables and startup instructions.
 
 ---
 
-# 🌍 Target Users
+## 📚 Documentation
 
-* Patients
-* Doctors
-* Hospital Staff
-* Receptionists
-* Hospital Administrators
+| Document | Description |
+|---|---|
+| [Installation Guide](docs/INSTALLATION_GUIDE.md) | Environment setup and installation |
+| [API Documentation](docs/API_DOCUMENTATION.md) | Backend API reference |
+| [AI Clinical Governance](docs/AI_CLINICAL_GOVERNANCE.md) | AI safety and governance |
+| [Interview Q&A](docs/INTERVIEW_QA.md) | Technical preparation |
+| [Documentation Index](docs/README.md) | Project documentation overview |
 
----
+## 🔐 Security and Responsible AI
 
-# 🔒 Security Goals
+MediConnect AI is designed with healthcare data protection and responsible AI principles in mind.
 
-* Secure Authentication
-* Role-Based Access Control (RBAC)
-* Encrypted Password Storage
-* Protected API Access
-* Secure Cloud Storage
-* Data Privacy Best Practices
+Key security considerations include:
 
----
+- JWT-based authentication.
+- Password hashing.
+- Role-based access control.
+- Protected API endpoints.
+- Request validation and rate limiting.
+- Secure environment variable management.
+- AI clinical governance considerations.
 
-# 📈 Future Scope
+Healthcare data is sensitive. Production deployment requires appropriate privacy, security, regulatory, and clinical validation before real patient use.
 
-* Video Consultation
-* Online Pharmacy Integration
-* Multi-Hospital SaaS Platform
-* Mobile Application
-* QR-Based Patient Check-In
-* Telemedicine Services
-* Wearable Device Integration
-* AI Health Monitoring
+## 🧪 Testing and Quality
 
----
+The repository includes:
 
-# 📌 Project Status
+- Backend unit tests.
+- Backend integration tests.
+- Frontend API tests.
+- GitHub Actions CI workflows.
+- Postman API resources.
 
-🚧 **Currently Under Active Development**
+Testing and CI execution should be completed and validated for each release.
 
-This project is being developed as a **portfolio-quality AI HealthTech application** following modern software engineering practices, including documentation, system architecture, clean code principles, and scalable design.
+## 🗺 Development Roadmap
 
----
+- [x] Initial project architecture and repository setup.
+- [x] Backend modular structure.
+- [x] Frontend feature and routing structure.
+- [x] Authentication and role-based access architecture.
+- [x] AI integration modules.
+- [x] API and testing documentation.
+- [ ] Complete frontend integration and build validation.
+- [ ] End-to-end testing across all user roles.
+- [ ] Production deployment and monitoring.
+- [ ] Further AI evaluation and clinical safety validation.
 
-# 📚 Learning Goals
+## 🎯 Future Enhancements
 
-This project is an opportunity to strengthen skills in:
-
-* Full-Stack Web Development
-* Artificial Intelligence Integration
-* REST API Development
-* Database Design
-* Authentication & Authorization
-* Cloud Deployment
-* Software Architecture
-* System Design
-* Git & GitHub
-* Technical Documentation
-
----
-
-
-# 👨‍💻 Developers
-
-### **Pooja M**
-
-**Final Year B.Tech – Artificial Intelligence & Data Science**
-
-* 📧 Email: [[your-email@example.com](mailto:pooja162006@gmail.com)]
-* 💼 LinkedIn: [https://linkedin.com/in/your-profile](https://www.linkedin.com/in/misspooja16/)
-* 💻 GitHub: [https://github.com/your-username](https://github.com/mpooja16)
+- Video consultation.
+- Telemedicine integration.
+- Multi-hospital support.
+- Mobile application.
+- QR-based patient check-in.
+- Advanced predictive hospital analytics.
+- Wearable health-device integration.
+- Expanded AI-assisted clinical workflows.
 
 ---
 
-### **Chandrumugil A**
+## 👩‍💻 Developer
 
-**Final Year B.Tech – Artificial Intelligence & Data Science**
+**Pooja M**
 
-* 📧 Email: [your-email@example.com](mailto:chandrumugil46@example.com)
-* 💼 LinkedIn: [https://linkedin.com/in/your-profile](https://www.linkedin.com/in/mr-c-800a43295/)
-* 💻 GitHub: [https://github.com/your-username](https://github.com/chandrumugil)
----
-## 🚀 About the Team
+Final-Year B.Tech — Artificial Intelligence and Data Science
 
-MediConnect AI is developed by **Pooja M** and **Chandrumugil A**, final-year B.Tech students specializing in **Artificial Intelligence & Data Science**.
+- GitHub: [@mpooja16](https://github.com/mpooja16)
+- Project Repository: [MediConnect AI](https://github.com/mpooja16/MediConnect-AI)
 
-Our mission is to design a modern, AI-powered healthcare platform that demonstrates industry-standard software engineering practices, full-stack development, and intelligent healthcare solutions. Through this project, we aim to build a scalable, secure, and user-centric HealthTech application while strengthening our expertise in Artificial Intelligence, cloud technologies, and modern web development.
+## 📄 License
 
-We believe technology can transform healthcare by making medical services more efficient, accessible, and intelligent.
-
-## 🤝 Contributors
-
-This project is collaboratively developed as a **portfolio-quality AI HealthTech platform**, following modern software engineering principles, clean architecture, and industry best practices.
-
-Together, we aim to build a scalable, intelligent, and user-centric healthcare solution that demonstrates practical AI integration and full-stack development skills.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 ---
-# 📄 License
 
-This project is licensed under the **MIT License**.
-
-Copyright (c) 2026 Pooja M & Chandrumugil A
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the conditions of the MIT License.
-
-See the **LICENSE** file for complete details.
-
-
-### ⭐ If you find this project interesting, consider giving it a star and following our development journey.
-
+<p align="center">
+  <b>Building smarter healthcare experiences through Artificial Intelligence and technology.</b>
+  <br />
+  ⭐ If you find this project interesting, consider giving the repository a star!
+</p>
